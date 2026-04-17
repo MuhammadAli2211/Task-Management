@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+
+    <link rel="stylesheet" href="Task 1.css">
+</head>
+
+<body>
+<header>
+    <h1>Task Management System</h1>
+</header>
+
+<form onsubmit="addTask(event)">
+    <input type="text" id="task" placeholder="Enter Task"><br><br>
+    <input type="text" id="desc" placeholder="Description"><br><br>
+    <input type="datetime-local" id="date"><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<h2>Task List</h2>
+<div id="task-list"></div>
+
+<script src="Task 1.js"></script>
+
+</body>
+</html>
